@@ -1,5 +1,5 @@
 # BackendDev
-##CLI
+## CLI
 ### Command
 - pwd >> print working directory
 - ls >> list files
