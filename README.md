@@ -8,5 +8,5 @@
 - clear >> clear the terminal text
 ---------------------------------
 ### create and delete
-touch file.txt
-rm file.txt
+- touch file.txt
+- rm file.txt
