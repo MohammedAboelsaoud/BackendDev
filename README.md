@@ -6,4 +6,7 @@
 - cd >> change Directory
 - mkdrir >> make directory
 - clear >> clear the terminal text
-
+---------------------------------
+### create and delete
+touch file.txt
+rm file.txt
